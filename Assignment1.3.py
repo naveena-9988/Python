@@ -1,0 +1,25 @@
+# Hemoglobin Level Checker
+
+# Ask the user for gender and hemoglobin value
+gender = input("Enter biological gender (male/female): ").lower()
+hemoglobin = float(input("Enter hemoglobin value (g/l): "))
+
+# Check ranges based on gender
+if gender == "female":
+    if hemoglobin < 117:
+        print("Hemoglobin value is low.")
+    elif hemoglobin <= 155:
+        print("Hemoglobin value is normal.")
+    else:
+        print("Hemoglobin value is high.")
+
+elif gender == "male":
+    if hemoglobin < 134:
+        print("Hemoglobin value is low.")
+    elif hemoglobin <= 167:
+        print("Hemoglobin value is normal.")
+    else:
+        print("Hemoglobin value is high.")
+
+else:
+    print("Invalid gender entered. Please enter 'male' or 'female'.")
